@@ -1,5 +1,15 @@
 Welcome to the microservices-architect-config-starter wiki!
 
+- 6 MICRO SERVICES
+- 1 is UI application , 1 API-GATEWAY (zuul) and
+- 4 are api application
+
+-Languages used
+  react js (Node- environment runtime, npm install- Build tool)
+  spring boot (jre -environment runtime, mvn -build tool, mvn install)
+  python (phython- environment runtime, pip install flask flask_cors- build tool)
+  node js (Node- environment runtime, npm install- Build tool)
+
 1. Write docker file for all the 6 micro service application using vs code
 
 2. And push the changes to gihub repo
