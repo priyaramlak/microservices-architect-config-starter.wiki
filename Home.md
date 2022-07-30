@@ -5,6 +5,7 @@ Welcome to the microservices-architect-config-starter wiki!
 - 4 are api application
 
 -Languages used
+
   react js (Node- environment runtime, npm install- Build tool)
 
   spring boot (jre -environment runtime, mvn -build tool, mvn install)
