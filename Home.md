@@ -34,3 +34,14 @@ Welcome to the microservices-architect-config-starter wiki!
 
 9. Once create the container then try to access the application using the your local host Ip address and port number of the UI application
    (localhost:8090)
+====================================
+Going to deploy using kubernetes
+
+1. Push the created docker images to docker hub 
+
+2. Now write kubernetes yaml configuration file for each applications
+
+3. Going to create deployment and service objects for all 6 microservices
+
+4. 
+3. 
